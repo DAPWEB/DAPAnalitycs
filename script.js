@@ -473,3 +473,21 @@ if (document.readyState === "loading") {
 } else {
   agregarTitulosDesarrollos();
 }
+
+/* Carga el video al abrir RUTA y detiene la reproducción al cerrar. */
+function initRutaPresentation() {
+  const modal = document.getElementById("devRutaModal");
+  const video = document.getElementById("rutaPresentationVideo");
+  if (!modal || !video) return;
+  modal.addEventListener("shown.bs.modal", () => {
+    video.src = video.dataset.videoSrc;
+  });
+  modal.addEventListener("hidden.bs.modal", () => {
+    video.removeAttribute("src");
+  });
+}
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", initRutaPresentation);
+} else {
+  initRutaPresentation();
+}
