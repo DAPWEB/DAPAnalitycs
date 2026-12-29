@@ -240,14 +240,51 @@
 
    <section class="section section-bg" id="desarrollos">
   <div class="section-overlay"></div>
-
   <div class="section-inner">
     <div class="section-heading center reveal">
       <p class="eyebrow">Desarrollos</p>
       <h2>Elige la solución que necesita tu operación.</h2>
     </div>
-
-    <div class="dev-grid">
+    <div class="dev-catalog">
+      <article class="platforms-panel reveal">
+        <span class="dev-card-label">Soluciones empresariales</span>
+        <h3>Plataformas</h3>
+        <p>Conoce nuestras soluciones para gestionar y automatizar tu empresa. Selecciona una plataforma para ver sus funciones.</p>
+        <div id="dapPlatformsCarousel" class="carousel slide platform-carousel" data-bs-interval="false" aria-label="Plataformas DAP" role="region" aria-roledescription="carrusel">
+          <div class="carousel-inner"><div class="carousel-item active">
+      <button class="platform-card" type="button" data-bs-toggle="modal" data-bs-target="#devRutaModal" aria-label="Conocer RUTA: Registro Unificado de Tiempo y Asistencia">
+        <span class="platform-badge">Nuevo · Conoce RUTA</span>
+        <img src="https://dapanalytics.com/assets/DAP_RUTA_LOGO_1.png" alt="Logotipo de RUTA" loading="lazy" width="360" height="200">
+        <strong>RUTA</strong><span class="platform-description">Registro Unificado de Tiempo y Asistencia</span>
+        <span class="platform-action">Ver presentación →</span>
+      </button>
+    </div><div class="carousel-item">
+      <button class="platform-card" type="button" data-bs-toggle="modal" data-bs-target="#devSigoModal" aria-label="Conocer SIGO: Sistema Integral de Gestión Operativa">
+        
+        <img src="assets/LOGO_DAP_SIGO_1.png" alt="Logotipo de SIGO" loading="lazy" width="360" height="200">
+        <strong>SIGO</strong><span class="platform-description">Sistema Integral de Gestión Operativa</span>
+        <span class="platform-action">Conocer plataforma →</span>
+      </button>
+    </div><div class="carousel-item">
+      <button class="platform-card" type="button" data-bs-toggle="modal" data-bs-target="#devPaseModal" aria-label="Conocer PASE: Plataforma de Accesos y Salidas Electrónicas">
+        
+        <img src="assets/LOGO_PASE_2.png" alt="Logotipo de PASE" loading="lazy" width="360" height="200">
+        <strong>PASE</strong><span class="platform-description">Plataforma de Accesos y Salidas Electrónicas</span>
+        <span class="platform-action">Conocer plataforma →</span>
+      </button>
+    </div><div class="carousel-item">
+      <button class="platform-card" type="button" data-bs-toggle="modal" data-bs-target="#devAccesoModal" aria-label="Conocer ACCESO: Gestión de contratistas en obra">
+        
+        <img src="assets/LOGO_DAP_ACCESO_1.png" alt="Logotipo de ACCESO" loading="lazy" width="360" height="200">
+        <strong>ACCESO</strong><span class="platform-description">Gestión de contratistas en obra</span>
+        <span class="platform-action">Conocer plataforma →</span>
+      </button>
+    </div></div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#dapPlatformsCarousel" data-bs-slide="prev" aria-label="Plataforma anterior"><span class="carousel-control-prev-icon" aria-hidden="true"></span></button>
+          <button class="carousel-control-next" type="button" data-bs-target="#dapPlatformsCarousel" data-bs-slide="next" aria-label="Plataforma siguiente"><span class="carousel-control-next-icon" aria-hidden="true"></span></button>
+          <div class="carousel-indicators"><button type="button" data-bs-target="#dapPlatformsCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="RUTA"></button><button type="button" data-bs-target="#dapPlatformsCarousel" data-bs-slide-to="1" class=""  aria-label="SIGO"></button><button type="button" data-bs-target="#dapPlatformsCarousel" data-bs-slide-to="2" class=""  aria-label="PASE"></button><button type="button" data-bs-target="#dapPlatformsCarousel" data-bs-slide-to="3" class=""  aria-label="ACCESO"></button></div>
+        </div>
+      </article>
       <article class="dev-card reveal">
   <span class="dev-card-label">Aplicaciones</span>
   <h3>Apps Prepago</h3>
@@ -271,32 +308,6 @@
     data-bs-target="#devAppsModal"
   >
     Conocer Apps
-  </button>
-</article>
-
-<article class="dev-card reveal">
-  <span class="dev-card-label">Soluciones empresariales</span>
-  <h3>Suites y Plataformas</h3>
-
-  <p>
-    Soluciones para gestionar y automatizar tu empresa
-    mediante una suscripción anual.
-  </p>
-
-  <img
-    class="dev-card-image"
-    src="assets/DAP_WEB_SUITE_PLATAFORMAS.png"
-    alt="Suites y plataformas empresariales de DAP"
-    loading="lazy"
-  />
-
-  <button
-    type="button"
-    class="btn primary dev-card-button"
-    data-bs-toggle="modal"
-    data-bs-target="#devSuitesModal"
-  >
-    Conocer Suites
   </button>
 </article>
     </div>
@@ -388,53 +399,31 @@
 </div>
 
 
-<!-- MODAL: SUITES Y PLATAFORMAS -->
-<div
-  class="modal fade dev-modal"
-  id="devSuitesModal"
-  tabindex="-1"
-  aria-labelledby="devSuitesModalTitle"
-  aria-hidden="true"
->
+<!-- MODAL: RUTA -->
+<div class="modal fade dev-modal" id="devRutaModal" tabindex="-1" aria-labelledby="devRutaModalTitle" aria-hidden="true">
   <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
     <div class="modal-content">
       <div class="modal-header">
-        <div>
-          <span class="dev-modal-kicker">Suites y Plataformas</span>
-          <h2 class="modal-title" id="devSuitesModalTitle">
-            Soluciones para tu empresa
-          </h2>
-        </div>
-
-        <button
-          type="button"
-          class="dev-close"
-          data-bs-dismiss="modal"
-          aria-label="Cerrar"
-        >
-          &times;
-        </button>
+        <div><span class="dev-modal-kicker">Plataformas DAP</span><h2 class="modal-title" id="devRutaModalTitle">RUTA | Registro Unificado de Tiempo y Asistencia</h2></div>
+        <button type="button" class="dev-close" data-bs-dismiss="modal" aria-label="Cerrar">&times;</button>
       </div>
-
-      <div class="modal-body">
-
-        <!-- SIGO -->
-        <details class="dev-product">
-
-          <summary>
-  <span class="dev-summary-label">
-    <img
-      src="assets/LOGO_DAP_SIGO_1.png"
-      alt=""
-      class="dev-summary-logo"
-    />
-    <span>SIGO | Sistema Integral de Gestión Operativa</span>
-  </span>
-
-  <span class="dev-summary-arrow" aria-hidden="true">⌄</span>
-</summary>
-
-          <div class="dev-product-body">
+      <div class="modal-body"><p>Controla los registros de entrada y salida de tu equipo con RUTA. Conoce la plataforma en este video de presentación.</p>
+<div class="ruta-video-container">
+  <iframe id="rutaPresentationVideo" title="Video de presentación de RUTA" data-video-src="https://drive.google.com/file/d/1Sic9rEBNsdpIqIDyOfeQZx7L2lVzl3zR/preview" allow="fullscreen" allowfullscreen></iframe>
+</div>
+<p class="ruta-video-link"><a href="https://drive.google.com/file/d/1Sic9rEBNsdpIqIDyOfeQZx7L2lVzl3zR/view" target="_blank" rel="noopener noreferrer">Abrir video en Google Drive ↗</a></p></div>
+    </div>
+  </div>
+</div>
+<!-- MODAL: SIGO -->
+<div class="modal fade dev-modal" id="devSigoModal" tabindex="-1" aria-labelledby="devSigoModalTitle" aria-hidden="true">
+  <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content">
+      <div class="modal-header">
+        <div><span class="dev-modal-kicker">Plataformas DAP</span><h2 class="modal-title" id="devSigoModalTitle">SIGO | Sistema Integral de Gestión Operativa</h2></div>
+        <button type="button" class="dev-close" data-bs-dismiss="modal" aria-label="Cerrar">&times;</button>
+      </div>
+      <div class="modal-body"><div class="dev-product-body">
             <div class="dev-product-grid">
               <div class="dev-product-copy">
                 <h3>SIGO | Sistema Integral de Gestión Operativa</h3>
@@ -530,27 +519,19 @@
                 <span class="carousel-control-next-icon" aria-hidden="true"></span>
               </button>
             </div>
-          </div>
-        </details>
-
-
-          <!-- PASE -->
-        <details class="dev-product">
-
-          <summary>
-  <span class="dev-summary-label">
-    <img
-      src="assets/LOGO_PASE_2.png"
-      alt=""
-      class="dev-summary-logo"
-    />
-    <span>PASE | Plataforma de Accesos y Salidas Electrónicas</span>
-  </span>
-
-  <span class="dev-summary-arrow" aria-hidden="true">⌄</span>
-</summary>
-
-          <div class="dev-product-body">
+          </div></div>
+    </div>
+  </div>
+</div>
+<!-- MODAL: PASE -->
+<div class="modal fade dev-modal" id="devPaseModal" tabindex="-1" aria-labelledby="devPaseModalTitle" aria-hidden="true">
+  <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content">
+      <div class="modal-header">
+        <div><span class="dev-modal-kicker">Plataformas DAP</span><h2 class="modal-title" id="devPaseModalTitle">PASE | Plataforma de Accesos y Salidas Electrónicas</h2></div>
+        <button type="button" class="dev-close" data-bs-dismiss="modal" aria-label="Cerrar">&times;</button>
+      </div>
+      <div class="modal-body"><div class="dev-product-body">
             <div class="dev-product-grid">
               <div class="dev-product-copy">
                 <h3>PASE | Plataforma de Accesos y Salidas Electrónicas</h3>
@@ -641,27 +622,19 @@
                 <span class="carousel-control-next-icon" aria-hidden="true"></span>
               </button>
             </div>
-          </div>
-        </details>
-
-
-        
-
-        <!-- ACCESO -->
-        <details class="dev-product">
-          <summary>
-  <span class="dev-summary-label">
-    <img
-      src="assets/LOGO_DAP_ACCESO_1.png"
-      alt=""
-      class="dev-summary-logo"
-    />
-    <span>ACCESO | Gestión de contratistas en obra</span>
-  </span>
-
-  <span class="dev-summary-arrow" aria-hidden="true">⌄</span>
-</summary>
-          <div class="dev-product-body">
+          </div></div>
+    </div>
+  </div>
+</div>
+<!-- MODAL: ACCESO -->
+<div class="modal fade dev-modal" id="devAccesoModal" tabindex="-1" aria-labelledby="devAccesoModalTitle" aria-hidden="true">
+  <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content">
+      <div class="modal-header">
+        <div><span class="dev-modal-kicker">Plataformas DAP</span><h2 class="modal-title" id="devAccesoModalTitle">ACCESO | Gestión de contratistas en obra</h2></div>
+        <button type="button" class="dev-close" data-bs-dismiss="modal" aria-label="Cerrar">&times;</button>
+      </div>
+      <div class="modal-body"><div class="dev-product-body">
             <div class="dev-product-grid">
               <div class="dev-product-copy">
                 <h3>ACCESO | Gestión de contratistas en obra</h3>
@@ -749,17 +722,12 @@
                 <span class="carousel-control-next-icon" aria-hidden="true"></span>
               </button>
             </div>
-          </div>
-        </details>
-
-      </div>
+          </div></div>
     </div>
   </div>
 </div>
 
-
-    
-   <section class="section section-bg" id="ia"> 
+<section class="section section-bg" id="ia"> 
      
      <div class="section-overlay"></div>
      <div class="section-inner ia-wrap"> <div class="section-heading reveal"> 
@@ -783,6 +751,10 @@
             <div>
               <span>Correo</span>
               <a href="mailto:contacto@dapanalytics.com">contacto@dapanalytics.com</a>
+            </div>
+            <div>
+              <span>WhatsApp</span>
+              <a href="https://wa.me/525555000052" target="_blank" rel="noopener noreferrer">+52 55 5500 0052</a>
             </div>
 
             <div>
